@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.vector_store/
+vector_store/
+uploads/
+.venv/
+venv/
+*.faiss
+*.pkl
+.streamlit/secrets.toml
